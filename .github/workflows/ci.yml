@@ -2,8 +2,7 @@ name: Sensor Service CI
 
 on:
   push:
-    paths:
-      - "sensor-service/**"
+
 
 jobs:
   build:
